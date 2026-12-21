@@ -1,0 +1,616 @@
+year,kind,next_country_name,stays,gt_million
+2012,Other cargo ship,Argentina,6,0.22629
+2012,Other cargo ship,Australia,3,0.082883
+2012,Other cargo ship,Azerbaijan,20,0.0746004
+2012,Other cargo ship,Bahrain,17,0.3425038796456363
+2012,Other cargo ship,Brazil,13,0.5216581066666667
+2012,Other cargo ship,Chile,1,0.031617
+2012,Other cargo ship,China,83,2.9598426990858884
+2012,Other cargo ship,Djibouti,1,0.017652
+2012,Other cargo ship,Egypt,23,0.630813
+2012,Other cargo ship,France,5,0.115912
+2012,Other cargo ship,India,112,2.725419709161285
+2012,Other cargo ship,Indonesia,15,0.42683
+2012,Other cargo ship,Iraq,66,0.26828987175955926
+2012,Other cargo ship,Israel,1,0.033044
+2012,Other cargo ship,Italy,2,0.016127
+2012,Other cargo ship,Japan,1,0.05728
+2012,Other cargo ship,Jordan,1,0.032795
+2012,Other cargo ship,Kazakhstan,12,0.032476
+2012,Other cargo ship,Kuwait,44,0.781647
+2012,Other cargo ship,Madagascar,1,0.042929
+2012,Other cargo ship,Malaysia,62,3.575861502222222
+2012,Other cargo ship,Mauritius,1,0.051255
+2012,Other cargo ship,Mexico,3,0.083499
+2012,Other cargo ship,Mozambique,1,0.022697
+2012,Other cargo ship,Oman,29,0.2922611227297908
+2012,Other cargo ship,Pakistan,40,2.097917
+2012,Other cargo ship,Philippines,7,0.090989
+2012,Other cargo ship,Qatar,27,0.4636935
+2012,Other cargo ship,Romania,1,0.043286
+2012,Other cargo ship,Russia,71,0.21624323033781565
+2012,Other cargo ship,Saudi Arabia,69,1.691537471234173
+2012,Other cargo ship,Singapore,218,7.422718155617439
+2012,Other cargo ship,South Africa,8,0.302013254057971
+2012,Other cargo ship,South Korea,1,0.029688
+2012,Other cargo ship,Sri Lanka,2,0.029597
+2012,Other cargo ship,Tanzania,11,0.25891358999999997
+2012,Other cargo ship,Thailand,18,0.959601
+2012,Other cargo ship,Turkey,1,0.043439
+2012,Other cargo ship,Turkmenistan,9,0.022767
+2012,Other cargo ship,Ukraine,1,0.037846
+2012,Other cargo ship,United Arab Emirates,1237,13.324232306695412
+2012,Other cargo ship,United States of America,1,0.033044
+2012,Other cargo ship,Uruguay,2,0.06908225405797101
+2012,Other cargo ship,Yemen,3,0.052188
+2012,Tanker,China,8,0.38602
+2012,Tanker,India,5,0.21925
+2012,Tanker,Indonesia,3,0.0690995
+2012,Tanker,Iraq,1,0.014103
+2012,Tanker,Japan,1,0.160133
+2012,Tanker,Malaysia,2,0.029349
+2012,Tanker,Oman,5,0.005045
+2012,Tanker,Russia,12,0.031374
+2012,Tanker,Saudi Arabia,3,0.111422
+2012,Tanker,Singapore,7,0.2811
+2012,Tanker,Turkmenistan,1,0.002615
+2012,Tanker,Ukraine,1,0.002615
+2012,Tanker,United Arab Emirates,29,0.969111
+2013,Other cargo ship,Azerbaijan,110,0.35577950073342274
+2013,Other cargo ship,Bahrain,8,0.16762656
+2013,Other cargo ship,Bangladesh,1,0.024536
+2013,Other cargo ship,Brazil,1,0.038077
+2013,Other cargo ship,China,73,2.6676635
+2013,Other cargo ship,Djibouti,1,0.021205
+2013,Other cargo ship,Egypt,9,0.24782
+2013,Other cargo ship,Guinea,1,0.023561
+2013,Other cargo ship,India,105,2.7506415
+2013,Other cargo ship,Indonesia,8,0.279941
+2013,Other cargo ship,Iraq,78,0.3839221496358921
+2013,Other cargo ship,Kazakhstan,34,0.1221891277771596
+2013,Other cargo ship,Kuwait,40,0.717998
+2013,Other cargo ship,Malaysia,70,3.5751061542801934
+2013,Other cargo ship,Maldives,1,0.001999
+2013,Other cargo ship,Netherlands,2,0.0
+2013,Other cargo ship,Oman,38,0.3307016249630826
+2013,Other cargo ship,Pakistan,35,1.4717004527568225
+2013,Other cargo ship,Philippines,1,0.007627
+2013,Other cargo ship,Qatar,41,0.21359539266430436
+2013,Other cargo ship,Russia,122,0.3531831916657394
+2013,Other cargo ship,Saudi Arabia,76,1.4698555802300661
+2013,Other cargo ship,Singapore,318,9.953293828943726
+2013,Other cargo ship,South Africa,2,0.04993
+2013,Other cargo ship,Sri Lanka,9,0.206286
+2013,Other cargo ship,Sudan,1,0.016694
+2013,Other cargo ship,Taiwan,4,0.116767
+2013,Other cargo ship,Tanzania,1,0.016694
+2013,Other cargo ship,Thailand,15,0.5376635
+2013,Other cargo ship,Turkey,1,0.022733
+2013,Other cargo ship,Turkmenistan,30,0.0635913
+2013,Other cargo ship,Ukraine,1,0.032474
+2013,Other cargo ship,United Arab Emirates,2341,23.395216025960963
+2013,Other cargo ship,Vietnam,1,0.033044
+2013,Tanker,Azerbaijan,1,0.002615
+2013,Tanker,China,7,0.877668
+2013,Tanker,Egypt,2,0.101173
+2013,Tanker,India,9,0.79185
+2013,Tanker,Kazakhstan,1,0.002615
+2013,Tanker,Malaysia,1,0.012273
+2013,Tanker,Oman,3,0.003027
+2013,Tanker,Russia,14,0.03661
+2013,Tanker,Saudi Arabia,2,0.214209
+2013,Tanker,Singapore,2,0.1775075
+2013,Tanker,South Korea,2,0.328456
+2013,Tanker,Turkey,1,0.081479
+2013,Tanker,Turkmenistan,13,0.033989
+2013,Tanker,United Arab Emirates,99,3.09815
+2014,Other cargo ship,Australia,1,0.002542
+2014,Other cargo ship,Azerbaijan,148,0.44990077499721814
+2014,Other cargo ship,Bahrain,26,0.8346863533333333
+2014,Other cargo ship,Brazil,4,0.166016
+2014,Other cargo ship,China,102,4.55296
+2014,Other cargo ship,Egypt,30,0.839966492138354
+2014,Other cargo ship,India,89,1.9552455
+2014,Other cargo ship,Indonesia,6,0.110414
+2014,Other cargo ship,Iraq,200,0.8007537487683292
+2014,Other cargo ship,Jordan,1,0.013066
+2014,Other cargo ship,Kazakhstan,55,0.19029959166573937
+2014,Other cargo ship,Kenya,3,0.050082
+2014,Other cargo ship,Kuwait,88,1.17228228993562
+2014,Other cargo ship,Malaysia,42,1.2351489880501738
+2014,Other cargo ship,Morocco,1,0.0
+2014,Other cargo ship,Myanmar,4,0.093144
+2014,Other cargo ship,Netherlands,2,0.0
+2014,Other cargo ship,Oman,34,0.367625
+2014,Other cargo ship,Pakistan,12,0.244694
+2014,Other cargo ship,Qatar,41,0.40265
+2014,Other cargo ship,Romania,1,0.022359
+2014,Other cargo ship,Russia,370,1.0564768999999998
+2014,Other cargo ship,Saudi Arabia,67,1.3780250650762527
+2014,Other cargo ship,Sierra Leone,1,0.050725
+2014,Other cargo ship,Singapore,299,8.279638561858862
+2014,Other cargo ship,South Africa,3,0.12925445333333332
+2014,Other cargo ship,South Korea,1,0.002416
+2014,Other cargo ship,Spain,1,0.050868
+2014,Other cargo ship,Sri Lanka,10,0.233536
+2014,Other cargo ship,Taiwan,4,0.11687
+2014,Other cargo ship,Tanzania,1,0.023285
+2014,Other cargo ship,Thailand,7,0.123781
+2014,Other cargo ship,Turkmenistan,39,0.09938209166573939
+2014,Other cargo ship,United Arab Emirates,2574,27.174819002443524
+2014,Other cargo ship,Uruguay,1,0.051208
+2014,Other cargo ship,Vietnam,1,0.015901
+2014,Other cargo ship,Yemen,1,0.015847
+2014,Tanker,Azerbaijan,6,0.015684
+2014,Tanker,Bahrain,1,0.000999
+2014,Tanker,China,7,0.755386
+2014,Tanker,Egypt,2,0.170924
+2014,Tanker,India,11,0.959777
+2014,Tanker,Iraq,3,0.49095
+2014,Tanker,Oman,9,0.009061
+2014,Tanker,Russia,19,0.049675
+2014,Tanker,Saudi Arabia,1,0.028952
+2014,Tanker,Singapore,5,0.820114
+2014,Tanker,South Korea,2,0.325695
+2014,Tanker,Turkmenistan,16,0.04501
+2014,Tanker,United Arab Emirates,102,2.1283502999999997
+2015,Other cargo ship,Albania,1,0.0
+2015,Other cargo ship,Australia,1,0.020141
+2015,Other cargo ship,Azerbaijan,69,0.21388520000000003
+2015,Other cargo ship,Bahrain,24,0.873764
+2015,Other cargo ship,Bangladesh,1,0.025891
+2015,Other cargo ship,Brazil,7,0.299151
+2015,Other cargo ship,China,68,3.43792
+2015,Other cargo ship,Djibouti,2,0.05367
+2015,Other cargo ship,Egypt,16,0.407044
+2015,Other cargo ship,India,101,2.7505393
+2015,Other cargo ship,Indonesia,7,0.230747
+2015,Other cargo ship,Iraq,133,0.5402154437631392
+2015,Other cargo ship,Italy,1,0.032983
+2015,Other cargo ship,Jordan,2,0.031461
+2015,Other cargo ship,Kazakhstan,67,0.223231
+2015,Other cargo ship,Kenya,2,0.03134
+2015,Other cargo ship,Kuwait,138,1.4359840567001152
+2015,Other cargo ship,Malaysia,77,3.893378988050174
+2015,Other cargo ship,Myanmar,2,0.046578
+2015,Other cargo ship,Oman,49,1.6392224
+2015,Other cargo ship,Pakistan,27,1.5982233
+2015,Other cargo ship,Philippines,5,0.038175
+2015,Other cargo ship,Qatar,98,0.9867739491824792
+2015,Other cargo ship,Russia,479,1.3557856000000001
+2015,Other cargo ship,Saudi Arabia,47,1.5192355
+2015,Other cargo ship,Singapore,215,5.6908265
+2015,Other cargo ship,Somalia,1,0.001768
+2015,Other cargo ship,South Africa,4,0.145076
+2015,Other cargo ship,South Korea,3,0.0773308796456363
+2015,Other cargo ship,Sri Lanka,24,0.799565
+2015,Other cargo ship,Taiwan,3,0.037502
+2015,Other cargo ship,Tanzania,4,0.060543
+2015,Other cargo ship,Thailand,3,0.049861
+2015,Other cargo ship,Turkey,2,0.04911
+2015,Other cargo ship,Turkmenistan,64,0.1855983
+2015,Other cargo ship,United Arab Emirates,2062,23.35945012090301
+2015,Other cargo ship,Uruguay,1,0.05113
+2015,Other cargo ship,Yemen,1,0.003147
+2015,Tanker,Azerbaijan,2,0.00523
+2015,Tanker,China,14,1.985409
+2015,Tanker,Egypt,7,0.512322
+2015,Tanker,India,9,0.775313
+2015,Tanker,Malaysia,1,0.018155
+2015,Tanker,Oman,4,0.011492
+2015,Tanker,Russia,48,0.12548
+2015,Tanker,Singapore,1,0.164796
+2015,Tanker,Turkey,5,0.423327
+2015,Tanker,Turkmenistan,8,0.020918
+2015,Tanker,United Arab Emirates,101,2.704902
+2016,Other cargo ship,Argentina,1,0.044543
+2016,Other cargo ship,Australia,1,0.01298
+2016,Other cargo ship,Azerbaijan,51,0.1679815
+2016,Other cargo ship,Bahrain,4,0.1179455
+2016,Other cargo ship,Bangladesh,1,0.024954
+2016,Other cargo ship,Belgium,2,0.03524
+2016,Other cargo ship,Brazil,3,0.125669
+2016,Other cargo ship,China,66,2.9697757154694773
+2016,Other cargo ship,Egypt,31,0.7414885904882155
+2016,Other cargo ship,France,1,0.035812
+2016,Other cargo ship,Germany,1,0.025391
+2016,Other cargo ship,India,113,4.389158813333333
+2016,Other cargo ship,Indonesia,12,0.313138
+2016,Other cargo ship,Iraq,89,0.7416834437575941
+2016,Other cargo ship,Jordan,2,0.015935
+2016,Other cargo ship,Kazakhstan,48,0.1795856
+2016,Other cargo ship,Kenya,6,0.136034
+2016,Other cargo ship,Kuwait,197,1.5340066497596392
+2016,Other cargo ship,Malaysia,127,7.266603895784913
+2016,Other cargo ship,Malta,2,0.072466
+2016,Other cargo ship,Mozambique,1,0.032309
+2016,Other cargo ship,Myanmar,1,0.023285
+2016,Other cargo ship,Oman,86,2.2277667526594307
+2016,Other cargo ship,Pakistan,43,2.7452487
+2016,Other cargo ship,Philippines,13,0.094592
+2016,Other cargo ship,Qatar,105,0.7153216417018672
+2016,Other cargo ship,Russia,291,0.8208541000000001
+2016,Other cargo ship,Saudi Arabia,51,2.2988916
+2016,Other cargo ship,Singapore,256,6.739012942947221
+2016,Other cargo ship,Somalia,2,0.019032
+2016,Other cargo ship,South Africa,2,0.091202
+2016,Other cargo ship,South Korea,2,0.07621
+2016,Other cargo ship,Sri Lanka,8,0.345331
+2016,Other cargo ship,Sudan,1,0.051055
+2016,Other cargo ship,Taiwan,6,0.203113
+2016,Other cargo ship,Tanzania,1,0.016694
+2016,Other cargo ship,Thailand,7,0.171588
+2016,Other cargo ship,Turkey,2,0.054409
+2016,Other cargo ship,Turkmenistan,42,0.11373440000000001
+2016,Other cargo ship,United Arab Emirates,2723,32.33937961065157
+2016,Other cargo ship,United States of America,1,0.007303
+2016,Other cargo ship,Uruguay,6,0.289715
+2016,Tanker,Azerbaijan,2,0.00523
+2016,Tanker,China,10,1.649085
+2016,Tanker,Egypt,1,0.085462
+2016,Tanker,India,19,2.020095
+2016,Tanker,Japan,1,0.159977
+2016,Tanker,Kazakhstan,10,0.026146
+2016,Tanker,Malaysia,2,0.173358
+2016,Tanker,Oman,21,0.054899
+2016,Tanker,Pakistan,1,0.002628
+2016,Tanker,Qatar,1,0.159977
+2016,Tanker,Russia,60,0.156862
+2016,Tanker,Saudi Arabia,1,0.008562
+2016,Tanker,Singapore,2,0.170924
+2016,Tanker,South Korea,9,1.150884
+2016,Tanker,Taiwan,1,0.018155
+2016,Tanker,Turkey,2,0.170924
+2016,Tanker,Turkmenistan,10,0.026148
+2016,Tanker,United Arab Emirates,154,6.9493295999999996
+2017,Other cargo ship,Argentina,2,0.0999915
+2017,Other cargo ship,Azerbaijan,117,0.3829938
+2017,Other cargo ship,Bahrain,3,0.019272785410992144
+2017,Other cargo ship,Brazil,3,0.132982
+2017,Other cargo ship,China,87,3.7181187488888887
+2017,Other cargo ship,Egypt,32,0.772951
+2017,Other cargo ship,Guinea,1,0.032578
+2017,Other cargo ship,India,160,4.392044973333333
+2017,Other cargo ship,Indonesia,12,0.255494
+2017,Other cargo ship,Iraq,387,1.634836200711694
+2017,Other cargo ship,Japan,4,0.21564
+2017,Other cargo ship,Jordan,1,0.022362
+2017,Other cargo ship,Kazakhstan,49,0.1758005
+2017,Other cargo ship,Kenya,9,0.153769
+2017,Other cargo ship,Kuwait,187,1.6005914572973685
+2017,Other cargo ship,Malaysia,129,6.795868091133177
+2017,Other cargo ship,Mozambique,3,0.127923
+2017,Other cargo ship,Myanmar,4,0.093148
+2017,Other cargo ship,Oman,89,0.9491089745284805
+2017,Other cargo ship,Pakistan,17,0.369856
+2017,Other cargo ship,Philippines,2,0.014509
+2017,Other cargo ship,Qatar,340,0.962233727952608
+2017,Other cargo ship,Russia,317,0.8648482
+2017,Other cargo ship,Saudi Arabia,96,6.8195973
+2017,Other cargo ship,Singapore,269,7.617189862115653
+2017,Other cargo ship,Somalia,4,0.014739
+2017,Other cargo ship,South Africa,1,0.01627
+2017,Other cargo ship,South Korea,3,0.157523
+2017,Other cargo ship,Sri Lanka,8,0.218695
+2017,Other cargo ship,Sudan,1,0.020965
+2017,Other cargo ship,Taiwan,4,0.153427
+2017,Other cargo ship,Tanzania,1,0.01567
+2017,Other cargo ship,Thailand,9,0.298138
+2017,Other cargo ship,Turkey,1,0.027681
+2017,Other cargo ship,Turkmenistan,45,0.12610939999999998
+2017,Other cargo ship,United Arab Emirates,3346,36.92399272381201
+2017,Other cargo ship,Uruguay,1,0.043007
+2017,Tanker,Azerbaijan,5,0.013073
+2017,Tanker,China,12,1.832777
+2017,Tanker,Egypt,3,0.240248
+2017,Tanker,India,31,2.985769
+2017,Tanker,Iraq,1,0.025214
+2017,Tanker,Kazakhstan,2,0.005228
+2017,Tanker,Malaysia,3,0.252478
+2017,Tanker,Oman,31,0.101964
+2017,Tanker,Russia,38,0.09934
+2017,Tanker,Singapore,3,0.410516
+2017,Tanker,South Korea,9,1.154406
+2017,Tanker,Turkmenistan,12,0.031376
+2017,Tanker,United Arab Emirates,163,8.631673
+2018,Other cargo ship,Argentina,1,0.048036
+2018,Other cargo ship,Azerbaijan,211,0.628163337958179
+2018,Other cargo ship,Bahrain,2,0.033186
+2018,Other cargo ship,Bangladesh,1,0.012838
+2018,Other cargo ship,Brazil,7,0.302288
+2018,Other cargo ship,China,69,3.035937033333333
+2018,Other cargo ship,Egypt,31,0.825567
+2018,Other cargo ship,Guinea,1,0.091407
+2018,Other cargo ship,India,167,4.93714
+2018,Other cargo ship,Indonesia,10,0.286363
+2018,Other cargo ship,Iraq,337,0.8664857482934808
+2018,Other cargo ship,Japan,2,0.118505
+2018,Other cargo ship,Jordan,1,0.039768
+2018,Other cargo ship,Kazakhstan,127,0.40905379999999997
+2018,Other cargo ship,Kenya,5,0.100336
+2018,Other cargo ship,Kuwait,289,1.650382125914386
+2018,Other cargo ship,Lithuania,1,0.049214
+2018,Other cargo ship,Malaysia,83,4.14932803161753
+2018,Other cargo ship,Mozambique,3,0.102004
+2018,Other cargo ship,Myanmar,3,0.064241
+2018,Other cargo ship,Netherlands,2,0.014147
+2018,Other cargo ship,Oman,113,1.1980586732864094
+2018,Other cargo ship,Pakistan,3,0.066081
+2018,Other cargo ship,Philippines,1,0.008507
+2018,Other cargo ship,Qatar,707,2.2258811129054523
+2018,Other cargo ship,Russia,252,0.7654653759163581
+2018,Other cargo ship,Saudi Arabia,60,4.364282507810945
+2018,Other cargo ship,Singapore,137,4.241772816129341
+2018,Other cargo ship,Somalia,8,0.041188
+2018,Other cargo ship,South Korea,2,0.067912
+2018,Other cargo ship,Sri Lanka,19,0.53611
+2018,Other cargo ship,Taiwan,6,0.219737
+2018,Other cargo ship,Tanzania,1,0.025391
+2018,Other cargo ship,Thailand,5,0.18335247333333332
+2018,Other cargo ship,Turkey,1,0.004038
+2018,Other cargo ship,Turkmenistan,35,0.09553343795817908
+2018,Other cargo ship,United Arab Emirates,3127,31.95884774366007
+2018,Other cargo ship,United States of America,1,0.0595293
+2018,Tanker,Azerbaijan,7,0.018299
+2018,Tanker,Bahrain,1,0.002873
+2018,Tanker,China,29,4.33585
+2018,Tanker,Egypt,4,0.325916
+2018,Tanker,GIB,2,0.328456
+2018,Tanker,India,44,4.704194
+2018,Tanker,Iraq,18,0.087322
+2018,Tanker,Japan,1,0.161486
+2018,Tanker,Kazakhstan,2,0.005228
+2018,Tanker,Malaysia,2,0.084425
+2018,Tanker,Oman,18,0.044659
+2018,Tanker,Pakistan,4,0.00938
+2018,Tanker,Qatar,10,0.00999
+2018,Tanker,Russia,7,0.018299
+2018,Tanker,South Korea,8,1.150043
+2018,Tanker,Spain,2,0.329444
+2018,Tanker,Taiwan,1,0.164796
+2018,Tanker,Turkmenistan,3,0.007843
+2018,Tanker,United Arab Emirates,133,4.208161
+2018,Tanker,United States of America,1,0.165784
+2019,Other cargo ship,Argentina,2,0.082486
+2019,Other cargo ship,Azerbaijan,270,0.7717704138745373
+2019,Other cargo ship,Belgium,1,0.023285
+2019,Other cargo ship,Brazil,8,0.316971
+2019,Other cargo ship,China,78,2.6789255889357038
+2019,Other cargo ship,Egypt,19,0.5846767397112206
+2019,Other cargo ship,India,145,3.2157025066666667
+2019,Other cargo ship,Indonesia,3,0.098231
+2019,Other cargo ship,Iraq,224,0.38492259322689343
+2019,Other cargo ship,Jordan,1,0.007949
+2019,Other cargo ship,Kazakhstan,104,0.34838769999999997
+2019,Other cargo ship,Kenya,6,0.155984
+2019,Other cargo ship,Kuwait,232,1.0263933523890227
+2019,Other cargo ship,Malaysia,48,3.024017
+2019,Other cargo ship,Myanmar,1,0.023432
+2019,Other cargo ship,Oman,105,0.17702749223047007
+2019,Other cargo ship,Qatar,799,1.269759952625203
+2019,Other cargo ship,Russia,280,0.8018030138745371
+2019,Other cargo ship,Saudi Arabia,5,0.020176
+2019,Other cargo ship,Singapore,26,0.8114813024001708
+2019,Other cargo ship,Somalia,1,0.002764
+2019,Other cargo ship,South Africa,1,0.05681
+2019,Other cargo ship,Sri Lanka,3,0.04625
+2019,Other cargo ship,Sudan,1,0.00049
+2019,Other cargo ship,Thailand,1,0.054809
+2019,Other cargo ship,Turkmenistan,75,0.1845677416236115
+2019,Other cargo ship,United Arab Emirates,3614,21.11123822530979
+2019,Other cargo ship,Uruguay,1,0.05205349333333333
+2019,Tanker,Azerbaijan,1,0.004534
+2019,Tanker,India,9,0.1863543
+2019,Tanker,Japan,1,0.161486
+2019,Tanker,Russia,3,0.013602
+2019,Tanker,United Arab Emirates,5,0.218039
+2020,Other cargo ship,Azerbaijan,163,0.46168881387453725
+2020,Other cargo ship,Bahrain,1,0.040562
+2020,Other cargo ship,Bangladesh,2,0.020124
+2020,Other cargo ship,Brazil,3,0.127385
+2020,Other cargo ship,China,28,1.1982895032202432
+2020,Other cargo ship,Egypt,25,0.8007785960934936
+2020,Other cargo ship,India,109,2.5243160864610075
+2020,Other cargo ship,Indonesia,3,0.058925
+2020,Other cargo ship,Iraq,159,0.3673011576725481
+2020,Other cargo ship,Jordan,1,0.00317
+2020,Other cargo ship,Kazakhstan,70,0.22866879999999998
+2020,Other cargo ship,Kenya,5,0.124853
+2020,Other cargo ship,Kuwait,350,0.7529785729194707
+2020,Other cargo ship,Malaysia,17,1.2956558213333333
+2020,Other cargo ship,Oman,432,0.6930272554142203
+2020,Other cargo ship,Philippines,1,0.009008
+2020,Other cargo ship,Qatar,995,1.1391721681603317
+2020,Other cargo ship,Russia,352,0.991065937958179
+2020,Other cargo ship,Saudi Arabia,1,0.03566887718002687
+2020,Other cargo ship,Singapore,1,0.008962
+2020,Other cargo ship,Somalia,3,0.018306
+2020,Other cargo ship,Sri Lanka,2,0.11649352200000002
+2020,Other cargo ship,Tanzania,1,0.01567
+2020,Other cargo ship,Thailand,6,0.104854
+2020,Other cargo ship,Turkmenistan,97,0.23860892774907436
+2020,Other cargo ship,United Arab Emirates,3509,17.609002366535552
+2020,Other cargo ship,Venezuela,1,0.01567
+2020,Other cargo ship,Vietnam,2,0.049168
+2020,Tanker,India,2,0.005746
+2020,Tanker,Pakistan,1,0.00542
+2020,Tanker,Russia,6,0.027204
+2021,Other cargo ship,Argentina,1,0.041254
+2021,Other cargo ship,Azerbaijan,79,0.2671060614582536
+2021,Other cargo ship,Bahrain,2,0.04478384128466039
+2021,Other cargo ship,Brazil,6,0.2392108346415262
+2021,Other cargo ship,China,46,1.820149
+2021,Other cargo ship,Egypt,39,1.3440018729247376
+2021,Other cargo ship,GIB,1,0.043151
+2021,Other cargo ship,India,127,3.337485033333333
+2021,Other cargo ship,Indonesia,2,0.03134
+2021,Other cargo ship,Iraq,68,0.25828714623879645
+2021,Other cargo ship,Kazakhstan,65,0.19822390000000004
+2021,Other cargo ship,Kenya,11,0.338221
+2021,Other cargo ship,Kuwait,568,1.1742890744735357
+2021,Other cargo ship,Malaysia,35,2.516480938
+2021,Other cargo ship,Mozambique,1,0.016694
+2021,Other cargo ship,Oman,596,1.1937384890296585
+2021,Other cargo ship,Pakistan,4,0.011535513873504545
+2021,Other cargo ship,Qatar,1162,1.1160642284771125
+2021,Other cargo ship,Russia,247,0.6679246999999999
+2021,Other cargo ship,Saudi Arabia,3,0.05708643727437642
+2021,Other cargo ship,Singapore,1,0.009649
+2021,Other cargo ship,Somalia,5,0.013906909456224983
+2021,Other cargo ship,South Africa,2,0.088469
+2021,Other cargo ship,Sri Lanka,22,1.5910281213333333
+2021,Other cargo ship,Tanzania,6,0.134952
+2021,Other cargo ship,Thailand,2,0.03779150333333334
+2021,Other cargo ship,Turkey,1,0.004038
+2021,Other cargo ship,Turkmenistan,142,0.38698658437476074
+2021,Other cargo ship,United Arab Emirates,5321,22.611321981689514
+2021,Tanker,Taiwan,2,0.009948
+2022,Other cargo ship,Azerbaijan,90,0.23130680428248557
+2022,Other cargo ship,Bahrain,1,0.023432
+2022,Other cargo ship,Brazil,2,0.083253
+2022,Other cargo ship,China,60,3.023123599333333
+2022,Other cargo ship,Djibouti,1,0.0026286413139829127
+2022,Other cargo ship,Egypt,27,0.7676598533333333
+2022,Other cargo ship,India,53,1.4833408822931913
+2022,Other cargo ship,Iraq,112,0.42001994552400257
+2022,Other cargo ship,Kazakhstan,53,0.191081
+2022,Other cargo ship,Kenya,11,0.259298
+2022,Other cargo ship,Kuwait,535,1.8617245966813059
+2022,Other cargo ship,Malaysia,30,2.486412306
+2022,Other cargo ship,Oman,807,1.2204445293182904
+2022,Other cargo ship,Pakistan,21,0.05489767384927276
+2022,Other cargo ship,Qatar,1097,1.22007234310995
+2022,Other cargo ship,Russia,216,0.5867536721572738
+2022,Other cargo ship,Saudi Arabia,2,0.010596131394052374
+2022,Other cargo ship,Singapore,4,0.03594
+2022,Other cargo ship,Somalia,14,0.03664417324299105
+2022,Other cargo ship,Sri Lanka,8,0.5967644586666666
+2022,Other cargo ship,Tanzania,3,0.078463
+2022,Other cargo ship,Thailand,2,0.048892
+2022,Other cargo ship,Turkmenistan,111,0.25187881728961004
+2022,Other cargo ship,United Arab Emirates,7900,33.460567622721165
+2022,Other cargo ship,Venezuela,1,0.01567
+2022,Other cargo ship,Vietnam,1,0.005057
+2022,Tanker,United Arab Emirates,2,0.041444
+2023,Other cargo ship,Azerbaijan,46,0.13164100257084332
+2023,Other cargo ship,Brazil,2,0.07116814063492063
+2023,Other cargo ship,China,145,7.321277973836577
+2023,Other cargo ship,Djibouti,1,0.0025397791374617644
+2023,Other cargo ship,Egypt,15,0.37516988116276606
+2023,Other cargo ship,India,32,0.8020758543528721
+2023,Other cargo ship,Indonesia,1,0.047984
+2023,Other cargo ship,Iraq,258,0.7662442588422682
+2023,Other cargo ship,Kazakhstan,77,0.289814856547396
+2023,Other cargo ship,Kenya,8,0.144901
+2023,Other cargo ship,Kuwait,465,1.6038056868017576
+2023,Other cargo ship,Malaysia,15,0.9361371213333333
+2023,Other cargo ship,Oman,974,3.3526605828053686
+2023,Other cargo ship,Pakistan,20,0.10572054928981807
+2023,Other cargo ship,Philippines,1,0.0038004259533771967
+2023,Other cargo ship,Qatar,575,0.6351389212556056
+2023,Other cargo ship,Russia,425,1.3101907020354364
+2023,Other cargo ship,Saudi Arabia,4,0.022876286157337746
+2023,Other cargo ship,Singapore,25,0.298943
+2023,Other cargo ship,Somalia,7,0.017678088799180654
+2023,Other cargo ship,Sri Lanka,4,0.135604
+2023,Other cargo ship,Tanzania,1,0.01567
+2023,Other cargo ship,Turkmenistan,103,0.28638308978233906
+2023,Other cargo ship,United Arab Emirates,7898,36.939613984580156
+2023,Other cargo ship,Venezuela,2,0.032364
+2023,Other cargo ship,Yemen,1,0.002997
+2023,Tanker,Oman,1,0.002645
+2023,Tanker,United Arab Emirates,2,0.006574
+2024,Other cargo ship,Azerbaijan,30,0.10502902187686554
+2024,Other cargo ship,Brazil,2,0.15902434
+2024,Other cargo ship,China,163,8.614813447333333
+2024,Other cargo ship,Djibouti,5,0.010435087927967868
+2024,Other cargo ship,Egypt,20,0.5393984285185185
+2024,Other cargo ship,India,43,1.2985737919868727
+2024,Other cargo ship,Indonesia,1,0.008962
+2024,Other cargo ship,Iraq,229,0.7838471240065389
+2024,Other cargo ship,Jordan,1,0.030662
+2024,Other cargo ship,Kazakhstan,73,0.23919362261740976
+2024,Other cargo ship,Kenya,9,0.16252
+2024,Other cargo ship,Kuwait,480,1.3989674236930199
+2024,Other cargo ship,Malaysia,19,0.601325
+2024,Other cargo ship,Mauritania,1,0.06045591
+2024,Other cargo ship,Oman,1013,1.1300760587293268
+2024,Other cargo ship,Pakistan,13,0.03792953881078039
+2024,Other cargo ship,Philippines,1,0.011443
+2024,Other cargo ship,Qatar,683,0.7413710225950663
+2024,Other cargo ship,Russia,576,2.1168231544284275
+2024,Other cargo ship,Saudi Arabia,4,0.057565
+2024,Other cargo ship,Singapore,18,0.161408
+2024,Other cargo ship,Somalia,10,0.02428552742478271
+2024,Other cargo ship,South Africa,1,0.038871
+2024,Other cargo ship,Sri Lanka,11,0.308541
+2024,Other cargo ship,Tanzania,2,0.021271
+2024,Other cargo ship,Turkmenistan,117,0.34911223932713165
+2024,Other cargo ship,Ukraine,1,0.029295
+2024,Other cargo ship,United Arab Emirates,9131,33.62444132183621
+2024,Other cargo ship,Uruguay,1,0.016951
+2024,Other cargo ship,Yemen,2,0.0028428912879409365
+2025,Other cargo ship,Azerbaijan,9,0.03447883488015579
+2025,Other cargo ship,Bahrain,9,0.3326771616982992
+2025,Other cargo ship,Brazil,3,0.11523033818958608
+2025,Other cargo ship,China,163,8.841003929165867
+2025,Other cargo ship,Djibouti,2,0.004691782575881873
+2025,Other cargo ship,Egypt,6,0.2272630337936508
+2025,Other cargo ship,Greece,1,0.09246413666666667
+2025,Other cargo ship,India,43,0.9998415760946824
+2025,Other cargo ship,Indonesia,4,0.035962
+2025,Other cargo ship,Iraq,294,0.833595811142073
+2025,Other cargo ship,Kazakhstan,76,0.2611905313196612
+2025,Other cargo ship,Kenya,7,0.122483
+2025,Other cargo ship,Kuwait,443,1.7836620997697417
+2025,Other cargo ship,Malaysia,30,0.871965
+2025,Other cargo ship,Netherlands,1,0.0012335287866150411
+2025,Other cargo ship,Oman,971,1.383880680507694
+2025,Other cargo ship,Pakistan,29,0.09350724014134665
+2025,Other cargo ship,Philippines,1,0.009008
+2025,Other cargo ship,Qatar,624,0.8640532204200575
+2025,Other cargo ship,Russia,327,1.2711064837399237
+2025,Other cargo ship,Saudi Arabia,17,0.8996527279424869
+2025,Other cargo ship,Singapore,26,0.250420232820888
+2025,Other cargo ship,Somalia,9,0.02779056010897004
+2025,Other cargo ship,South Africa,2,0.1267413740717568
+2025,Other cargo ship,Sri Lanka,5,0.140355
+2025,Other cargo ship,Tanzania,7,0.10956486312921729
+2025,Other cargo ship,Turkey,2,0.02337605904761905
+2025,Other cargo ship,Turkmenistan,73,0.22995590298137952
+2025,Other cargo ship,United Arab Emirates,9484,36.36387499508144
+2025,Other cargo ship,Vietnam,1,0.009963
+2025,Other cargo ship,Yemen,3,0.008856638176527157
+2026,Other cargo ship,Argentina,1,0.05115769333333334
+2026,Other cargo ship,Australia,1,0.048036
+2026,Other cargo ship,Azerbaijan,31,0.10716352187686554
+2026,Other cargo ship,Bahrain,3,0.03322323432096697
+2026,Other cargo ship,Brazil,12,0.4903145532476448
+2026,Other cargo ship,China,32,2.0578685093333333
+2026,Other cargo ship,Djibouti,1,0.0023577290942124883
+2026,Other cargo ship,Egypt,8,0.20491767944690917
+2026,Other cargo ship,GIB,2,0.07946102451566951
+2026,Other cargo ship,India,35,0.8408927578481562
+2026,Other cargo ship,Indonesia,2,0.011432271565761898
+2026,Other cargo ship,Iraq,166,0.6143580946261541
+2026,Other cargo ship,Kazakhstan,25,0.08162357364682253
+2026,Other cargo ship,Kenya,3,0.048034
+2026,Other cargo ship,Kuwait,41,0.1989450913444167
+2026,Other cargo ship,Malaysia,14,0.4207455033333334
+2026,Other cargo ship,Mauritius,1,0.029905282666666668
+2026,Other cargo ship,Oman,1073,2.5007669383238036
+2026,Other cargo ship,Pakistan,45,0.1758825657697623
+2026,Other cargo ship,Qatar,284,0.7242559640819919
+2026,Other cargo ship,REU,1,0.043827
+2026,Other cargo ship,Russia,508,2.069977528323056
+2026,Other cargo ship,Saudi Arabia,13,0.26858335239915676
+2026,Other cargo ship,Singapore,7,0.14829549784929072
+2026,Other cargo ship,Somalia,2,0.016681281679595376
+2026,Other cargo ship,South Africa,3,0.15572697
+2026,Other cargo ship,Sri Lanka,9,0.300934
+2026,Other cargo ship,Turkey,1,0.03876040857142857
+2026,Other cargo ship,Turkmenistan,81,0.2631395035226784
+2026,Other cargo ship,United Arab Emirates,3616,14.081053742672225
+2026,Other cargo ship,Uruguay,6,0.263174377114289
+2026,Tanker,Russia,5,0.024685
+2026,Tanker,United Arab Emirates,1,0.038889
